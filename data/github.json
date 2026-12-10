@@ -1,21 +1,11 @@
 {
   "username": "fabiolrocha",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-10",
   "timezone": "UTC",
-  "from": "2025-12-09",
-  "to": "2026-12-08",
+  "from": "2025-12-11",
+  "to": "2026-12-10",
   "public_repositories": 16,
   "days": [
-    {
-      "date": "2025-12-09",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-11",
       "count": 0,
@@ -1828,6 +1818,16 @@
     },
     {
       "date": "2026-12-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-10",
       "count": 0,
       "level": 0
     }
