@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="430" height="1006" viewBox="0 0 430 1006" role="img" aria-labelledby="title desc">
 <title id="title">Fábio Luiz — identidade e atividade</title>
-<desc id="desc">Logo FL em um losango escuro, com faixa verde ascendente. Fábio Luiz, Brasília, Brasil. Desenvolvedor Full-stack. 1992 contribuições em 365 dias; 154 dias ativos; maior sequência de 13 dias.</desc>
+<desc id="desc">Logo FL em um losango escuro, com faixa verde ascendente. Fábio Luiz, Brasília, Brasil. Desenvolvedor Full-stack. 2149 contribuições em 365 dias; 159 dias ativos; maior sequência de 13 dias.</desc>
 <style>
 text { font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
 :root {
@@ -96,7 +96,7 @@ text { font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monosp
 <rect class="terminal-cursor" x="408" y="12" width="5" height="10" rx="1" fill="var(--accent, #7ee787)"/>
 <rect x="18.0" y="52" width="192.0" height="86" rx="6" fill="var(--panel, #161b22)" stroke="var(--tile-border, #252c35)"/>
 <text x="30.0" y="74" font-size="14" fill="var(--muted, #9da7b3)" >sequência atual</text>
-<text x="30.0" y="108" font-size="32" fill="var(--accent, #7ee787)" class="metric-value" font-weight="700" style="animation-delay:-0ms">0</text>
+<text x="30.0" y="108" font-size="32" fill="var(--accent, #7ee787)" class="metric-value" font-weight="700" style="animation-delay:-0ms">1</text>
 <text x="30.0" y="126" font-size="12" fill="var(--muted, #9da7b3)" >dias seguidos</text>
 <rect x="220.0" y="52" width="192.0" height="86" rx="6" fill="var(--panel, #161b22)" stroke="var(--tile-border, #252c35)"/>
 <text x="232.0" y="74" font-size="14" fill="var(--muted, #9da7b3)" >maior sequência</text>
@@ -104,11 +104,11 @@ text { font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monosp
 <text x="232.0" y="126" font-size="12" fill="var(--muted, #9da7b3)" >dias no período</text>
 <rect x="18.0" y="148" width="192.0" height="86" rx="6" fill="var(--panel, #161b22)" stroke="var(--tile-border, #252c35)"/>
 <text x="30.0" y="170" font-size="14" fill="var(--muted, #9da7b3)" >contribuições</text>
-<text x="30.0" y="204" font-size="32" fill="var(--text, #e6edf3)" class="metric-value" font-weight="700" style="animation-delay:-800ms">1.992</text>
+<text x="30.0" y="204" font-size="32" fill="var(--text, #e6edf3)" class="metric-value" font-weight="700" style="animation-delay:-800ms">2.149</text>
 <text x="30.0" y="222" font-size="12" fill="var(--muted, #9da7b3)" >últimos 365 dias</text>
 <rect x="220.0" y="148" width="192.0" height="86" rx="6" fill="var(--panel, #161b22)" stroke="var(--tile-border, #252c35)"/>
 <text x="232.0" y="170" font-size="14" fill="var(--muted, #9da7b3)" >dias ativos</text>
-<text x="232.0" y="204" font-size="32" fill="var(--text, #e6edf3)" class="metric-value" font-weight="700" style="animation-delay:-1200ms">154</text>
+<text x="232.0" y="204" font-size="32" fill="var(--text, #e6edf3)" class="metric-value" font-weight="700" style="animation-delay:-1200ms">159</text>
 <text x="232.0" y="222" font-size="12" fill="var(--muted, #9da7b3)" >de 365 dias</text>
 <rect x="18.0" y="244" width="192.0" height="86" rx="6" fill="var(--panel, #161b22)" stroke="var(--tile-border, #252c35)"/>
 <text x="30.0" y="266" font-size="14" fill="var(--muted, #9da7b3)" >melhor dia</text>
@@ -116,62 +116,62 @@ text { font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monosp
 <text x="30.0" y="318" font-size="12" fill="var(--muted, #9da7b3)" >16/11/2026</text>
 <rect x="220.0" y="244" width="192.0" height="86" rx="6" fill="var(--panel, #161b22)" stroke="var(--tile-border, #252c35)"/>
 <text x="232.0" y="266" font-size="14" fill="var(--muted, #9da7b3)" >média / dia ativo</text>
-<text x="232.0" y="300" font-size="32" fill="var(--text, #e6edf3)" class="metric-value" font-weight="700" style="animation-delay:-2000ms">12,9</text>
+<text x="232.0" y="300" font-size="32" fill="var(--text, #e6edf3)" class="metric-value" font-weight="700" style="animation-delay:-2000ms">13,5</text>
 <text x="232.0" y="318" font-size="12" fill="var(--muted, #9da7b3)" >contribuições</text>
 <rect x="18" y="344" width="394" height="160" rx="6" fill="var(--panel, #161b22)" stroke="var(--tile-border, #252c35)"/>
 <text x="30" y="367" font-size="12" fill="var(--muted, #9da7b3)" >contribuições / mês</text>
 <path d="M30 478H400" stroke="var(--border, #30363d)"/>
 <text x="40.23" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">dez</text>
-<rect class="month" x="58.46" y="476.13" width="20.46" height="1.87" rx="2" fill="var(--bar, #3e9654)">
+<rect class="month" x="58.46" y="476.22" width="20.46" height="1.78" rx="2" fill="var(--bar, #3e9654)">
 <title>2026-01: 19 contribuições</title>
 </rect>
 <text x="68.69" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">jan</text>
-<rect class="month" x="86.92" y="476.82" width="20.46" height="1.18" rx="2" fill="var(--bar, #3e9654)">
+<rect class="month" x="86.92" y="476.87" width="20.46" height="1.13" rx="2" fill="var(--bar, #3e9654)">
 <title>2026-02: 12 contribuições</title>
 </rect>
 <text x="97.15" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">fev</text>
-<rect class="month" x="115.38" y="462.91" width="20.46" height="15.09" rx="2" fill="var(--bar, #3e9654)">
+<rect class="month" x="115.38" y="463.65" width="20.46" height="14.35" rx="2" fill="var(--bar, #3e9654)">
 <title>2026-03: 153 contribuições</title>
 </rect>
 <text x="125.62" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">mar</text>
-<rect class="month" x="143.85" y="472.58" width="20.46" height="5.42" rx="2" fill="var(--bar, #3e9654)">
+<rect class="month" x="143.85" y="472.84" width="20.46" height="5.16" rx="2" fill="var(--bar, #3e9654)">
 <title>2026-04: 55 contribuições</title>
 </rect>
 <text x="154.08" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">abr</text>
-<rect class="month" x="172.31" y="475.34" width="20.46" height="2.66" rx="2" fill="var(--bar, #3e9654)">
+<rect class="month" x="172.31" y="475.47" width="20.46" height="2.53" rx="2" fill="var(--bar, #3e9654)">
 <title>2026-05: 27 contribuições</title>
 </rect>
 <text x="182.54" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">mai</text>
-<rect class="month" x="200.77" y="475.24" width="20.46" height="2.76" rx="2" fill="var(--bar, #3e9654)">
+<rect class="month" x="200.77" y="475.37" width="20.46" height="2.63" rx="2" fill="var(--bar, #3e9654)">
 <title>2026-06: 28 contribuições</title>
 </rect>
 <text x="211.0" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">jun</text>
-<rect class="month" x="229.23" y="472.38" width="20.46" height="5.62" rx="2" fill="var(--bar, #3e9654)">
+<rect class="month" x="229.23" y="472.65" width="20.46" height="5.35" rx="2" fill="var(--bar, #3e9654)">
 <title>2026-07: 57 contribuições</title>
 </rect>
 <text x="239.46" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">jul</text>
-<rect class="month" x="257.69" y="460.05" width="20.46" height="17.95" rx="2" fill="var(--bar, #3e9654)">
+<rect class="month" x="257.69" y="460.93" width="20.46" height="17.07" rx="2" fill="var(--bar, #3e9654)">
 <title>2026-08: 182 contribuições</title>
 </rect>
 <text x="267.92" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">ago</text>
-<rect class="month" x="286.15" y="464.88" width="20.46" height="13.12" rx="2" fill="var(--bar, #3e9654)">
+<rect class="month" x="286.15" y="465.53" width="20.46" height="12.47" rx="2" fill="var(--bar, #3e9654)">
 <title>2026-09: 133 contribuições</title>
 </rect>
 <text x="296.38" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">set</text>
-<rect class="month" x="314.62" y="450.78" width="20.46" height="27.22" rx="2" fill="var(--bar, #3e9654)">
-<title>2026-10: 276 contribuições</title>
+<rect class="month" x="314.62" y="441.99" width="20.46" height="36.01" rx="2" fill="var(--bar, #3e9654)">
+<title>2026-10: 384 contribuições</title>
 </rect>
 <text x="324.85" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">out</text>
 <rect class="month" x="343.08" y="392.00" width="20.46" height="86.00" rx="2" fill="var(--accent, #7ee787)">
-<title>2026-11: 872 contribuições</title>
+<title>2026-11: 917 contribuições</title>
 </rect>
-<text x="353.31" y="386.0" font-size="10" fill="var(--text, #e6edf3)" text-anchor="middle">872</text>
+<text x="353.31" y="386.0" font-size="10" fill="var(--text, #e6edf3)" text-anchor="middle">917</text>
 <text x="353.31" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">nov</text>
-<rect class="month" x="371.54" y="460.44" width="20.46" height="17.56" rx="2" fill="var(--bar, #3e9654)">
-<title>2026-12: 178 contribuições</title>
+<rect class="month" x="371.54" y="460.93" width="20.46" height="17.07" rx="2" fill="var(--bar, #3e9654)">
+<title>2026-12: 182 contribuições</title>
 </rect>
 <text x="381.77" y="495" font-size="9" fill="var(--muted, #9da7b3)" text-anchor="middle">dez</text>
 <text x="18" y="527" font-size="11" fill="var(--muted, #9da7b3)" >16 repositórios públicos</text>
-<text x="18" y="546" font-size="10" fill="var(--muted, #9da7b3)" >atualizado em 14/12/2026</text>
+<text x="18" y="546" font-size="10" fill="var(--muted, #9da7b3)" >atualizado em 15/12/2026</text>
 </g>
 </svg>
